@@ -1,0 +1,341 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About &amp; Features — mAIl.karo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="227bce567dd684a4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-purple': '#6C4CE5',
+        'brand-violet': '#A78BFA',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#532ECC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6C4CE5',
+        'light-on-primary-container': '#EDE5FF',
+        'light-secondary': '#674BB5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AB8FFE',
+        'light-on-secondary-container': '#3F1E8C',
+        'light-tertiary': '#7F3F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A35300',
+        'light-on-tertiary-container': '#FFE4D3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8FF',
+        'light-on-background': '#1C1A23',
+        'light-surface': '#FDF8FF',
+        'light-surface-dim': '#DDD8E5',
+        'light-surface-bright': '#FDF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F1FE',
+        'light-surface-container': '#F1EBF9',
+        'light-surface-container-high': '#ECE6F3',
+        'light-surface-container-highest': '#E6E0ED',
+        'light-on-surface': '#1C1A23',
+        'light-surface-variant': '#E6DFF4',
+        'light-on-surface-variant': '#484555',
+        'light-outline': '#797586',
+        'light-outline-variant': '#CAC4D7',
+        'light-inverse-surface': '#312F39',
+        'light-inverse-on-surface': '#F4EEFC',
+        'light-inverse-primary': '#CABEFF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#CABEFF',
+        'dark-on-primary': '#320099',
+        'dark-primary-container': '#6C4CE5',
+        'dark-on-primary-container': '#EDE5FF',
+        'dark-secondary': '#CEBDFF',
+        'dark-on-secondary': '#381385',
+        'dark-secondary-container': '#4F319C',
+        'dark-on-secondary-container': '#BEA8FF',
+        'dark-tertiary': '#FFB783',
+        'dark-on-tertiary': '#4F2500',
+        'dark-tertiary-container': '#A35300',
+        'dark-on-tertiary-container': '#FFE4D3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14121B',
+        'dark-on-background': '#E6E0ED',
+        'dark-surface': '#14121B',
+        'dark-surface-dim': '#14121B',
+        'dark-surface-bright': '#3A3842',
+        'dark-surface-container-lowest': '#0F0D16',
+        'dark-surface-container-low': '#1C1A23',
+        'dark-surface-container': '#201E28',
+        'dark-surface-container-high': '#2B2932',
+        'dark-surface-container-highest': '#36333D',
+        'dark-on-surface': '#E6E0ED',
+        'dark-surface-variant': '#484555',
+        'dark-on-surface-variant': '#CAC4D7',
+        'dark-outline': '#938EA0',
+        'dark-outline-variant': '#484555',
+        'dark-inverse-surface': '#E6E0ED',
+        'dark-inverse-on-surface': '#312F39',
+        'dark-inverse-primary': '#6140DA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Inter:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-md sm:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../landing-page/LandingPage.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">mAIl.karo</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../landing-page/LandingPage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../email-generator/EmailGenerator.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Generator</a>
+          <a href="../rewrite-email/RewriteEmail.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Rewrite</a>
+          <a href="../about-features/AboutAndFeatures.html" aria-current="page" class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Features &amp; About</a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-gutter-sm">
+          <a href="../email-generator/EmailGenerator.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded-md bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Start Writing</span>
+          </a>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-nav" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+          <a href="../landing-page/LandingPage.html" class="px-gutter-sm py-2 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low">Home</a>
+          <a href="../email-generator/EmailGenerator.html" class="px-gutter-sm py-2 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low">Generator</a>
+          <a href="../rewrite-email/RewriteEmail.html" class="px-gutter-sm py-2 rounded-md font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low">Rewrite</a>
+          <a href="../about-features/AboutAndFeatures.html" aria-current="page" class="px-gutter-sm py-2 rounded-md bg-light-surface-container-low font-label text-label-lg text-light-primary">Features &amp; About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Intro Section -->
+      <section class="py-gutter-xl md:py-section">
+        <div class="max-w-[1200px] mx-auto px-gutter-md sm:px-gutter-lg flex flex-col gap-gutter-md max-w-3xl">
+          <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified</span>
+            <span>About mAIl.karo</span>
+          </span>
+          <h1 class="font-headline text-headline-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+            Clear communication for every stage of your career.
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            mAIl.karo helps you get past the blank page. Instead of spending twenty minutes wording a sensitive request or double-checking grammar, you focus on your core message while our workspace shapes the structure and tone.
+          </p>
+        </div>
+      </section>
+
+      <!-- Audience Benefits Grid -->
+      <section class="py-gutter-xl bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-md sm:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Built for Students, Job Seekers, and Professionals
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Purpose-driven presets and tone controls tailored to real-world situations.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 items-stretch gap-gutter-lg">
+            <!-- Students -->
+            <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-container-low text-light-primary">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Students</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Write respectful emails to professors, request recommendation letters, apply for internships, or submit college administrative requests without second-guessing your phrasing.
+                  </p>
+                </div>
+              </div>
+              <a href="../email-generator/EmailGenerator.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span>Try Internship Request</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Job Seekers -->
+            <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-container-low text-light-primary">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">work</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Job Seekers</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Stand out in crowded hiring inboxes with concise application emails, polite interview follow-ups, and thoughtful thank-you notes that highlight your experience.
+                  </p>
+                </div>
+              </div>
+              <a href="../email-generator/EmailGenerator.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span>Draft Job Application</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Professionals -->
+            <article class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-container-low text-light-primary">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">business_center</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Professionals</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Save hours every week on meeting requests, client updates, leave notices, and formal escalations—or tighten wordy drafts in seconds with Rewrite mode.
+                  </p>
+                </div>
+              </div>
+              <a href="../rewrite-email/RewriteEmail.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span>Polish Existing Draft</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Banner -->
+      <section class="py-gutter-xl md:py-section">
+        <div class="max-w-[1200px] mx-auto px-gutter-md sm:px-gutter-lg">
+          <div class="p-gutter-xl rounded-xl bg-light-primary text-light-on-primary flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg shadow-md">
+            <div class="flex flex-col gap-gutter-xs max-w-xl">
+              <h2 class="font-headline text-title-lg md:text-headline-md text-light-on-primary">Ready to write your next email?</h2>
+              <p class="font-body text-body-md text-light-on-primary-container">
+                Open the generator to draft from scratch, or paste a rough message into Rewrite mode.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <a href="../email-generator/EmailGenerator.html" class="px-gutter-lg py-3 rounded-md bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                Start Writing
+              </a>
+              <a href="../rewrite-email/RewriteEmail.html" class="px-gutter-lg py-3 rounded-md border border-light-on-primary/40 text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                Try Rewrite
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant py-gutter-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-md sm:px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-headline text-title-md text-light-on-surface">mAIl.karo</span>
+          <span class="font-body text-body-md text-light-on-surface-variant">AI Email Writing Workspace</span>
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../landing-page/LandingPage.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Home</a>
+          <a href="../email-generator/EmailGenerator.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Generator</a>
+          <a href="../rewrite-email/RewriteEmail.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Rewrite</a>
+          <a href="../about-features/AboutAndFeatures.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">About</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    menuBtn.addEventListener('click', () => {
+      const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!expanded));
+      mobileNav.hidden = expanded;
+    });
+  </script>
+
+
+</body></html>
